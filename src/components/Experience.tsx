@@ -84,7 +84,7 @@ const Experience: React.FC = () => (
     </Fade>
     <div className="rows">
       {EXPERIENCE.map((job, i) => (
-        <Fade key={job.company} delay={0.04 + i * 0.05}>
+        <Fade key={`${job.company}-${job.period}`} delay={0.04 + i * 0.05}>
           <JobEntry job={job} />
         </Fade>
       ))}
