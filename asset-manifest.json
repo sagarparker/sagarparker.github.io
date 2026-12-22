@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.23796f49.css",
-    "main.js": "/static/js/main.0774591b.js",
+    "main.js": "/static/js/main.9b9d01f0.js",
     "static/js/453.a7d99afe.chunk.js": "/static/js/453.a7d99afe.chunk.js",
     "static/media/trusttag.png": "/static/media/trusttag.d3006e89b0ddcfddbe4a.png",
     "static/media/r_python.png": "/static/media/r_python.7592a736086e0b4d5333.png",
@@ -9,13 +9,15 @@
     "static/media/java.jpg": "/static/media/java.3826ec8c6920c5011d5e.jpg",
     "static/media/collective.png": "/static/media/collective.7ae7edbae1798f457aa1.png",
     "static/media/profile_pic.jpeg": "/static/media/profile_pic.933ef6d2806bcce727ea.jpeg",
+    "static/media/gridbalance.svg": "/static/media/gridbalance.6f4d0dfbcab3fb04d36e1c62e0163349.svg",
+    "static/media/mediamesh.svg": "/static/media/mediamesh.bb6df92ccf33b56cbf7e57ef04e234a9.svg",
     "index.html": "/index.html",
     "main.23796f49.css.map": "/static/css/main.23796f49.css.map",
-    "main.0774591b.js.map": "/static/js/main.0774591b.js.map",
+    "main.9b9d01f0.js.map": "/static/js/main.9b9d01f0.js.map",
     "453.a7d99afe.chunk.js.map": "/static/js/453.a7d99afe.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.23796f49.css",
-    "static/js/main.0774591b.js"
+    "static/js/main.9b9d01f0.js"
   ]
 }
