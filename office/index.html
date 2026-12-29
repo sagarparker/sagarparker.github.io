@@ -2,11 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
     <title>Dunder Mifflin Scranton | Sagar Parker's interactive portfolio</title>
     <link rel="icon" type="image/svg+xml" href="/office/favicon.svg" />
-    <script type="module" crossorigin src="/office/assets/index-Caca62ex.js"></script>
-    <link rel="stylesheet" crossorigin href="/office/assets/index-CeLsroqB.css">
+    <script type="module" crossorigin src="/office/assets/index-BkuK6LNx.js"></script>
+    <link rel="stylesheet" crossorigin href="/office/assets/index-CxuoszKt.css">
   </head>
   <body>
     <canvas id="scene"></canvas>
@@ -29,6 +29,7 @@
       <div id="hotbar"></div>
     </div>
 
+    <div id="joystick" class="hidden" aria-label="Move"><div class="stick"></div></div>
     <div id="prompt" class="hidden"></div>
     <div id="toast" class="hidden">
       <div id="toast-title"></div>
@@ -56,9 +57,12 @@
         <div class="intro-tag">Paper Company, Inc. · Scranton, PA</div>
         <p id="intro-text"></p>
         <ul class="intro-keys">
-          <li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrow keys to walk</li>
-          <li>Move the mouse to look around (click to capture it, <kbd>Esc</kbd> to release)</li>
-          <li>Look at someone and press <kbd>E</kbd> to talk · <kbd>M</kbd> mutes the music</li>
+          <li class="desktop-only"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrow keys to walk</li>
+          <li class="desktop-only">Move the mouse to look around (click to capture it, <kbd>Esc</kbd> to release)</li>
+          <li class="desktop-only">Look at someone and press <kbd>E</kbd> to talk · <kbd>M</kbd> mutes the music</li>
+          <li class="touch-only">Use the stick at the bottom left to walk</li>
+          <li class="touch-only">Drag anywhere else to look around</li>
+          <li class="touch-only">Walk up to someone and tap "Talk" to chat</li>
         </ul>
         <button id="start-btn" class="mc-button" disabled>Loading…</button>
       </div>
