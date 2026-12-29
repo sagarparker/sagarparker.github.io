@@ -4,7 +4,9 @@ import Fade from './Fade';
 const About: React.FC = () => (
   <section id="about" className="section">
     <Fade>
-      <h2 className="section-title">About</h2>
+      <h2 className="section-title">
+        <a href="#about">About</a>
+      </h2>
     </Fade>
     <Fade delay={0.04}>
       <p className="prose">

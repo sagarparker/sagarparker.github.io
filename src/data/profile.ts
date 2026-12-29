@@ -3,14 +3,16 @@ import turingLogo from '../assets/images/turing_logo.png';
 
 export const LINKS = {
   github: 'https://github.com/sagarparker',
-  linkedin: 'https://www.linkedin.com/in/sagar-parker-07561b1a3/',
+  linkedin: 'https://www.linkedin.com/in/sagarparker',
   leetcode: 'https://leetcode.com/u/sagar8parker/',
 };
+
+type BulletPart = string | { text: string; href: string };
 
 export interface Role {
   title: string;
   period: string;
-  bullets: string[];
+  bullets: (string | BulletPart[])[];
 }
 
 export interface Job {
@@ -27,7 +29,7 @@ export interface Job {
 
 export const EXPERIENCE: Job[] = [
   {
-    company: 'Marlin Protocol',
+    company: 'Marlin Protocol (Blackfish Technologies)',
     monogram: 'M',
     logo: marlinLogo,
     href: 'https://www.marlin.org/',
@@ -39,19 +41,52 @@ export const EXPERIENCE: Job[] = [
         title: 'Software Engineer',
         period: 'December 2024 - May 2026',
         bullets: [
-          'Led R&D for the Twitter Agent Service, an AI agent built with Python and BrowserUse to automate browser workflows inside AWS Nitro TEEs, managing API keys to post verifiable tweets with zero credential leaks.',
-          'Engineered the Oyster Serverless CLI in Rust, enabling developers to test code locally and deploy to the Oyster Serverless platform built on AWS Nitro Enclaves and the workerd runtime, cutting deployment cycles by 65%.',
-          'Architected Oyster Persistent Storage using NFS, GoCryptfs, Linux, Docker, and Nix, enabling robust data persistence across system reboots with 100% state integrity.',
-          'Spearheaded R&D for Oyster Serverless, deploying the Cloudflare workerd runtime inside AWS Nitro Enclaves via Docker and cgroups to execute JS and WASM code with sub-100ms cold boot latency.',
-          'Developed the client SDK in TypeScript and a multithreaded zk-proof generator in Rust for Kalypso, running SP1 provers on NVIDIA GPUs using CUDA for 50+ organizations requesting proofs daily.',
+          [
+            'Spearheaded R&D for ',
+            {
+              text: 'Oyster Serverless',
+              href: 'https://docs.marlin.org/oyster/protocol/serverless/',
+            },
+            ', enabling confidential JavaScript and WASM code execution with sub-100ms cold starts by deploying Cloudflare’s workerd runtime inside AWS Nitro Enclaves using Docker and Linux cgroups.',
+          ],
+          [
+            'Engineered the ',
+            {
+              text: 'Oyster Serverless CLI',
+              href: 'https://github.com/marlinprotocol/oyster-monorepo/tree/master/cli/oyster-serverless',
+            },
+            ' in Rust, streamlining project scaffolding, local testing, and function deployment into a unified developer workflow, cutting deployment cycles by 65%.',
+          ],
+          [
+            'Enabled 50+ organizations to request zero-knowledge proofs daily by contributing to Kalypso’s client-side ',
+            {
+              text: 'TypeScript SDK',
+              href: 'https://github.com/marlinprotocol/Kalypso-SDK',
+            },
+            ' and a multithreaded Rust ',
+            {
+              text: 'proof generator',
+              href: 'https://hackmd.io/@bQuZLii7S1KhYnSq4NHTqg/Hkt5Qzt9p',
+            },
+            ' running SP1 provers on NVIDIA GPUs using CUDA.',
+          ],
+          [
+            'Unlocked ',
+            {
+              text: 'persistent storage',
+              href: 'https://hackmd.io/@sagarmarlin/Hkv1Qgehgg',
+            },
+            ' for Docker workloads in AWS Nitro Enclaves by enabling FUSE in the enclave’s Linux kernel, layering gocryptfs over NFS, and using Nix for reproducible builds, preserving data across reboots.',
+          ],
+          'Implemented distributed telemetry and monitoring pipelines with real-time alerts across backend services using Prometheus, PostgreSQL, and Grafana, reducing incident MTTR by 80%.',
         ],
       },
     ],
     skills: [
       'Rust',
       'TypeScript',
-      'Python',
-      'BrowserUse',
+      'JavaScript',
+      'WASM',
       'AWS Nitro Enclaves',
       'Docker',
       'Nix',
@@ -59,8 +94,13 @@ export const EXPERIENCE: Job[] = [
       'SP1',
       'NVIDIA GPUs',
       'CUDA',
-      'TEE',
-      'ZK',
+      'Linux',
+      'FUSE',
+      'gocryptfs',
+      'NFS',
+      'Prometheus',
+      'PostgreSQL',
+      'Grafana',
     ],
   },
   {
@@ -93,7 +133,7 @@ export const EXPERIENCE: Job[] = [
     ],
   },
   {
-    company: 'Marlin Protocol',
+    company: 'Marlin Protocol (Blackfish Technologies)',
     monogram: 'M',
     logo: marlinLogo,
     href: 'https://www.marlin.org/',
@@ -106,8 +146,22 @@ export const EXPERIENCE: Job[] = [
         period: 'December 2021 - June 2024',
         bullets: [
           'Built 5+ frontend web applications using React and TypeScript, integrating APIs and smart contracts to enable the protocol to gain over $200M in Total Value Locked (TVL).',
-          'Played a key role in building Marlin Oyster, a TEE system based on AWS Nitro Enclaves, enabling isolated backend workloads to execute verifiably and securely with 100% attestation integrity.',
-          'Implemented distributed telemetry and monitoring pipelines across backend services using Prometheus, PostgreSQL, and Grafana, tracking system health to reduce incident MTTR by 80%.',
+          [
+            'Led R&D for Marlin ',
+            {
+              text: 'Oyster',
+              href: 'https://docs.marlin.org/oyster/protocol/cvm',
+            },
+            ' from prototype to production, enabling clients to independently verify that their backend workloads ran on the expected enclave image using AWS Nitro Enclaves and remote attestation.',
+          ],
+          [
+            'Built a ',
+            {
+              text: 'Python AI agent',
+              href: 'https://github.com/marlinprotocol/twitter-agent-service',
+            },
+            ' with BrowserUse and the OpenAI API to manage Twitter credentials inside AWS Nitro Enclaves, allowing applications to post tweets without exposing API keys or access tokens to external callers.',
+          ],
         ],
       },
     ],
@@ -116,10 +170,10 @@ export const EXPERIENCE: Job[] = [
       'React',
       'AWS Nitro Enclaves',
       'Solidity',
-      'Prometheus',
-      'PostgreSQL',
-      'Grafana',
-      'TEE',
+      'Remote attestation',
+      'Python',
+      'BrowserUse',
+      'OpenAI API',
     ],
   },
 ];

@@ -2,6 +2,8 @@ import React from 'react';
 import Fade from './Fade';
 import FeatureHeader from './FeatureHeader';
 import { ArrowUpRight, GitHub, Trophy } from './Icons';
+import mediaMeshImg from '../assets/images/mediamesh.svg';
+import gridBalanceImg from '../assets/images/gridbalance.svg';
 import collectiveImg from '../assets/images/collective.png';
 import trusttagImg from '../assets/images/trusttag.png';
 import x402ChatImg from '../assets/images/x402_chat.png';
@@ -27,6 +29,14 @@ const projects: Project[] = [
     award: 'Winner: Polygon India BUILD IT Hackathon (₹40,000)',
   },
   {
+    title: 'MediaMesh',
+    description:
+      "When a wildlife editor needs that one shot of a heron taking off, MediaMesh finds it without anyone scrubbing through hours of footage. It ranks photos and sampled video frames against the search with EmbeddingGemma and pgvector, then checks the details against each frame's caption. Editors get back matching photos and frame timestamps.",
+    tech: ['Python', 'FastAPI', 'EmbeddingGemma', 'PostgreSQL', 'pgvector'],
+    github: 'https://github.com/sagarparker/CMPE_272_PROJECT',
+    image: mediaMeshImg,
+  },
+  {
     title: 'rpython',
     description:
       'A Python interpreter written in Rust, featuring an AST parser, a two-pass bytecode compiler, and a stack-based virtual machine that supports dynamic control flow, nested functions, and isolated lexical scopes.',
@@ -41,6 +51,14 @@ const projects: Project[] = [
     tech: ['Rust', 'React', 'TypeScript', 'x402', 'Ollama', 'TEE'],
     github: 'https://github.com/marlinprotocol/x402-ollama',
     image: x402ChatImg,
+  },
+  {
+    title: 'GridBalance',
+    description:
+      'Neighborhood transformers can overload when too many EVs charge at once. PyFlink measures the load on each transformer every five seconds using readings from Kafka. GridBalance slows charging near capacity and restores it once the load is safe. A grid agent can propose reserves for homes, but an operator has to approve them.',
+    tech: ['Python', 'Kubernetes', 'Azure AKS', 'Kafka', 'Flink'],
+    github: 'https://github.com/snkprdhn/CMPE-273-Group-10-Project',
+    image: gridBalanceImg,
   },
   {
     title: 'TrustTag',
@@ -113,7 +131,7 @@ const Projects: React.FC = () => (
     <FeatureHeader
       label="My Projects"
       title="Check out my latest work"
-      lede="A mix of shipped infrastructure and hackathon builds, mostly around verifiable compute, payments, and blockchain systems."
+      lede="Projects in media search, EV charging, programming languages, and blockchain infrastructure."
     />
     <div className="project-grid">
       {projects.map((project, i) => (

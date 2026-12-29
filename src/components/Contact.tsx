@@ -7,7 +7,7 @@ const Contact: React.FC = () => (
   <footer id="contact" className="contact">
     <Fade>
       <div className="contact-card">
-        <span className="rule-label contact-badge">Contact</span>
+        <a href="#contact" className="rule-label contact-badge">Contact</a>
 
         <div className="contact-inner">
           <h2 className="contact-title">Get in Touch</h2>

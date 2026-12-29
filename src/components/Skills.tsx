@@ -9,7 +9,9 @@ const PillSection: React.FC<{ id: string; title: string; items: string[] }> = ({
 }) => (
   <section id={id} className="section">
     <Fade>
-      <h2 className="section-title">{title}</h2>
+      <h2 className="section-title">
+        <a href={`#${id}`}>{title}</a>
+      </h2>
     </Fade>
     <div className="pill-grid">
       {items.map((item, i) => (

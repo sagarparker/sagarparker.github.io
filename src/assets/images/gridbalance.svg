@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-400 0 1600 500" width="1600" height="500">
+  <title>GridBalance EV charging</title>
+  <desc>A driver checks her phone beside a charging electric car, with power lines and wind turbines in the distance.</desc>
+  <defs>
+    <linearGradient id="paint" x2="0" y2="1">
+      <stop stop-color="#ffab37"/><stop offset=".55" stop-color="#fb8129"/><stop offset="1" stop-color="#ed5625"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".9" y2=".35">
+      <stop stop-color="#32606b"/><stop offset="1" stop-color="#193446"/>
+    </linearGradient>
+    <linearGradient id="pants" x2=".88" y2=".32">
+      <stop stop-color="#234a5c"/><stop offset="1" stop-color="#153144"/>
+    </linearGradient>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="4" height="4">
+      <circle cx="1" cy="1" r=".95" fill="#15354b"/>
+      <circle cx="3" cy="3" r=".95" fill="#15354b"/>
+    </pattern>
+    <g id="wheel">
+      <circle r="47" fill="#153244"/>
+      <circle r="33" fill="#59868b"/>
+      <circle r="28" fill="#c5d9c3"/>
+      <path fill="#fff4cf" d="M-27 6a28 28 0 0 1 49-23L5 2-8 5-23 16z"/>
+      <g fill="#37616b">
+        <path id="spoke" d="M-15-18q12-9 23-4L-4-10z"/>
+        <use href="#spoke" transform="rotate(72)"/><use href="#spoke" transform="rotate(144)"/>
+        <use href="#spoke" transform="rotate(216)"/><use href="#spoke" transform="rotate(288)"/>
+      </g>
+      <circle r="8" fill="#153244"/>
+    </g>
+    <g id="turbine" fill="#fff8d9">
+      <path d="M-2 0h4l4 158H-6z"/>
+      <path id="blade" d="M-3 0q-7-27 2-85Q4-55 5-28L3 0z"/>
+      <use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/>
+      <circle r="6" fill="#457c7a"/>
+    </g>
+  </defs>
+
+  <!-- Landscape and distribution lines -->
+  <path fill="#fff1d2" d="M-400 0h1600v500H-400z"/>
+  <circle cx="341" cy="189" r="221" fill="#ffb07a"/>
+  <circle cx="302" cy="140" r="63" fill="#ffe8a3"/>
+  <path fill="#fff1d2" d="M-75 164q8-35 51-35 32-64 86-12 36-11 48 19 38-2 45 28zm235-77q0-18 23-18 18-34 45-3 23 0 26 21zm241 86q8-25 34-20 14-31 46-14 31-5 42 20 23-3 30 14z"/>
+  <path fill="#a0cabb" d="M-400 287q175-131 360-38 111-92 276-19t278-1q120-83 244 4 185-126 442-20v224H-400z"/>
+  <path fill="#75ac9d" d="M-400 288q124-94 219-49t189 15q171-50 295 2t290-3q133-57 248 28t359-33v162H-400z"/>
+  <g fill="none" stroke="#487776" stroke-linejoin="round">
+    <path stroke-width="5" d="M444 294 481 59l37 235m-70-184 33-36 33 36h-66zm-14 43 47-39 47 39h-94z"/>
+    <path stroke-width="3" d="m466 155 38 41-52 47 66 51m-22-139-38 41 52 47-66 51m3-183v11m68-11v11m-80 30v11m92-11v11"/>
+    <path stroke-width="2.8" d="M151 0Q284 160 447 122M75 0Q268 197 435 163m80-41q159 60 396-126M527 163q209 68 419-166"/>
+  </g>
+  <use href="#turbine" transform="translate(239 148)"/>
+  <use href="#turbine" transform="translate(331 193) scale(.63)"/>
+  <path fill="#457c75" d="M-400 348Q-17 259 303 302t464-8q112-48 433 7v114H-400z"/>
+  <path fill="#ffda9a" d="M-400 385h1600v115H-400z"/>
+  <path fill="#ffac70" d="M-400 432h1600v68H-400z"/>
+  <path fill="url(#dots)" opacity=".2" d="M-400 432H54l-91 68h-363zM750 433h450v67H644z"/>
+  <ellipse cx="417" cy="435" rx="342" ry="15" fill="#c16840" opacity=".55"/>
+
+  <!-- Charging station -->
+  <rect x="615" y="416" width="126" height="17" rx="6" fill="#173647"/>
+  <rect x="623" y="137" width="106" height="284" rx="21" fill="#1d4b57"/>
+  <rect x="623" y="137" width="90" height="284" rx="19" fill="#fdf7d9"/>
+  <path fill="#87c0af" d="M623 277h90v139h-90z"/>
+  <path fill="url(#dots)" opacity=".17" d="M623 277h90v139h-90z"/>
+  <rect x="634" y="153" width="68" height="106" rx="10" fill="#193749"/>
+  <path fill="#ffbc3f" d="M667 164h20l-15 26h16l-36 41 10-31h-14z"/>
+  <path stroke="#72d39d" stroke-width="9" stroke-dasharray="9 5" d="M644 242h41"/>
+  <path stroke="#52757a" stroke-width="9" d="M686 242h8"/>
+  <path stroke="#306968" stroke-width="4" stroke-linecap="round" d="M643 352h49m-49 10h49m-49 10h49"/>
+  <rect x="718" y="219" width="18" height="35" rx="6" fill="#193749"/>
+
+  <!-- Electric hatchback -->
+  <path fill="#17384a" d="m184 333 369-13 36 50-8 30-373 2z"/>
+  <path fill="url(#paint)" d="M165 366q0-38 31-50 30-12 78-21l70-49q24-18 55-19h65q43 0 65 22l58 53q13 11 13 31v43q0 22-18 23h-15c5-80-111-84-111 1H312c0-83-112-82-111 0h-27q-15-1-13-17z"/>
+  <path fill="url(#glass)" d="M290 295q14-11 62-44 18-12 47-12h62q37 0 56 20l26 28q6 7-5 7l-233 9q-24 1-15-8z"/>
+  <path fill="#5c9293" d="m296 293 56-42q18-12 47-12h21l-54 61-61 3q-24 1-9-10z"/>
+  <path fill="#9bc4af" d="m319 302 51-60 14-2-53 62zm118-4 46-56 9 3-44 52z" opacity=".7"/>
+  <path fill="#17374a" d="m407 236 3 65 14-1-7-64zm98 59-16-50 6 1 24 49z"/>
+  <path fill="none" stroke="#cf551f" stroke-width="2.5" d="M311 304q-14 13-10 36l20 46h130l24-45 42-29 1-16m-98 3-3 86"/>
+  <path fill="#c44425" d="M162 373h41l-3 26h-25q-16-1-14-17zm149 9h145v18H311zm256-9h33q1 25-18 26h-15z"/>
+  <path fill="#19374a" d="M164 388h38v14h-31q-9-1-7-14zm147 2h148v12H311zm256-3h31q-2 15-18 15h-13z"/>
+  <path fill="#ffda7a" d="m209 315 79-17 11 8-103 18z"/>
+  <path fill="#fff4c8" d="M169 345q6-16 16-17l40-2-20 17-36 7z"/>
+  <path fill="#c33722" d="m551 298 30-2q13 9 17 22l-25-2z"/>
+  <path d="M376 319h21m69-3h20" stroke="#7a4234" stroke-width="6" stroke-linecap="round"/>
+  <path fill="#193749" d="m313 311-11-7-8-1 5-11 17 10z"/>
+  <rect x="284" y="280" width="29" height="19" rx="9" fill="#fc9b26"/>
+  <path fill="#eb5522" d="M284 290h29q0 10-11 10h-7q-11 0-11-10"/>
+  <use href="#wheel" x="256" y="390"/>
+  <use href="#wheel" x="512" y="390"/>
+  <path d="M730 236q39 11 36 110c-2 88-47 118-116 110-66-8-39-93-53-112" fill="none" stroke="#163749" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="570" cy="332" r="14" fill="#fff6d3"/>
+  <path d="M570 332h15l12 12" stroke="#1c394b" stroke-width="17" stroke-linecap="round" fill="none"/>
+  <path stroke="#74ad9f" stroke-width="4" d="M580 324v16"/>
+
+  <!-- Driver checking the charger -->
+  <ellipse cx="126" cy="458" rx="80" ry="7" fill="#d07648"/>
+  <path fill="#153345" d="m93 430 16 2 9 13 17 6q5 8-5 8H90zm52 3h15l10 12 18 6q5 8-5 8h-41z"/>
+  <path fill="url(#pants)" d="M81 259h69l8 64 8 117h-25l-24-115-6 116H83l-6-124z"/>
+  <path fill="#356170" d="m98 278 13 20-1 142H86l-5-123z"/>
+  <path fill="url(#dots)" opacity=".38" d="m98 278 13 20-1 142H86z"/>
+  <path fill="#17364a" d="M99 174q-36-10-34-46 1-35 38-41 46-5 52 41l-19 38z"/>
+  <circle cx="78" cy="96" r="25" fill="#17364a"/>
+  <path fill="#a1542d" d="M105 139q4 18-9 28l24 36 13-25-5-24z"/>
+  <path fill="#71351f" d="m110 143 18 11 3 16-23-14z"/>
+  <path fill="#aa572d" d="M126 107q14 12 24 10l2 16 7 11-7 3q-1 18-12 16l-23-10-9-12z"/>
+  <path fill="#183548" d="M96 152q-12-34 9-51l27 1q-6 33-22 36z"/>
+  <circle cx="110" cy="137" r="7" fill="#a7542c"/>
+  <circle cx="112" cy="150" r="9" stroke="#ffcc5f" stroke-width="3" fill="none"/>
+  <path fill="#fffbe1" d="M96 162q-34 9-28 48l15 61h64l11-59q10-32-24-44l-17 28z"/>
+  <path fill="#56998b" d="m96 162 21 34 17-28 14 7-13 61 21 44H78l-9-62z"/>
+  <path fill="#27706f" d="M80 201q11 26 48 54l12 25H78z"/>
+  <path fill="#ffe6a7" d="m97 159 20 37-23-16zm20 37 19-32 5 12z"/>
+  <path fill="#a5542e" d="m143 228 19-6 16-23 9 11-14 35-31 6z"/>
+  <path fill="#163748" d="m165 209 17-41q1-4 6-4h17q3 0 2 5l-18 44z"/>
+  <path fill="#9ed6bf" d="m172 203 14-35h16l-15 35z"/>
+  <path fill="#9a4828" d="m150 229 16-28 2-13q4-4 6 2v9l13-7q5-2 4 4l-7 13-15 7-6 20z"/>
+  <path fill="#fef9df" d="M78 177q16-9 29 12l26 38 23-13 12 20-31 21q-11 7-22-4L75 209q-13-21 3-32"/>
+  <path fill="url(#dots)" opacity=".27" d="m74 203 55 40 31-19 8 10-31 21q-11 7-22-4z"/>
+</svg>

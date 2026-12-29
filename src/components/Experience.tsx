@@ -1,7 +1,29 @@
 import React from 'react';
 import Fade from './Fade';
 import { ChevronDown } from './Icons';
-import { EXPERIENCE, Job } from '../data/profile';
+import { EXPERIENCE, Job, Role } from '../data/profile';
+
+const RoleBullets: React.FC<{ bullets: Role['bullets'] }> = ({ bullets }) => (
+  <ul className="bullets">
+    {bullets.map((bullet, index) => (
+      <li key={index}>
+        {[bullet].flat().map((part) =>
+          typeof part === 'string' ? part : (
+            <a
+              key={part.href}
+              className="link link--accent"
+              href={part.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {part.text}
+            </a>
+          )
+        )}
+      </li>
+    ))}
+  </ul>
+);
 
 const JobEntry: React.FC<{ job: Job }> = ({ job }) => {
   const multiRole = job.roles.length > 1;
@@ -24,7 +46,7 @@ const JobEntry: React.FC<{ job: Job }> = ({ job }) => {
           <div className="row-body">
             <div className="row-head">
               <div className="row-name">
-                {job.company}
+                <span>{job.company}</span>
                 <ChevronDown className="chevron" />
               </div>
               <div className="row-meta">
@@ -49,20 +71,12 @@ const JobEntry: React.FC<{ job: Job }> = ({ job }) => {
                     <span>{role.period}</span>
                   </div>
                 </div>
-                <ul className="bullets">
-                  {role.bullets.map((bullet) => (
-                    <li key={bullet}>{bullet}</li>
-                  ))}
-                </ul>
+                <RoleBullets bullets={role.bullets} />
               </div>
             ))}
           </div>
         ) : (
-          <ul className="bullets" style={{ marginTop: '0.5rem' }}>
-            {job.roles[0].bullets.map((bullet) => (
-              <li key={bullet}>{bullet}</li>
-            ))}
-          </ul>
+          <RoleBullets bullets={job.roles[0].bullets} />
         )}
 
         <div className="tag-grid" style={{ marginTop: '0.75rem' }}>

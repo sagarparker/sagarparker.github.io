@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useState } from 'react';
 import {
   Award,
   Briefcase,
@@ -28,6 +28,14 @@ const readTheme = (): Theme =>
 const Dock: React.FC = () => {
   const [active, setActive] = useState<string>('hero');
   const [theme, setTheme] = useState<Theme>('light');
+
+  // The browser can look for a shared URL's fragment before React mounts.
+  useLayoutEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'instant' as ScrollBehavior });
+    }
+  }, []);
 
   useEffect(() => {
     setTheme(readTheme());
@@ -61,11 +69,6 @@ const Dock: React.FC = () => {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const jumpTo = (e: React.MouseEvent, id: string) => {
-    e.preventDefault();
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
-  };
-
   return (
     <nav className="dock-wrap" aria-label="Section navigation">
       <div className="dock">
@@ -77,7 +80,6 @@ const Dock: React.FC = () => {
             data-label={label}
             aria-label={label}
             aria-current={active === id ? 'true' : undefined}
-            onClick={(e) => jumpTo(e, id)}
           >
             <Icon />
           </a>

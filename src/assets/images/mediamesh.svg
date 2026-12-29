@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-400 0 1600 500" width="1600" height="500">
+  <title>MediaMesh wildlife search</title>
+  <desc>An editor finds footage of an elephant at sunset in a library of nature videos.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#ee8050"/><stop offset="1" stop-color="#ffd473"/>
+    </linearGradient>
+    <linearGradient id="leaf" x2=".25" y2="1">
+      <stop stop-color="#559f79"/><stop offset="1" stop-color="#226060"/>
+    </linearGradient>
+    <linearGradient id="shirt" x2="1" y2=".35">
+      <stop stop-color="#e87c23"/><stop offset="1" stop-color="#ffba3f"/>
+    </linearGradient>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="4" height="4">
+      <circle cx="1" cy="1" r=".9" fill="#183649"/>
+      <circle cx="3" cy="3" r=".9" fill="#183649"/>
+    </pattern>
+    <clipPath id="video"><rect x="233" y="145" width="271" height="168" rx="10"/></clipPath>
+  </defs>
+
+  <!-- The sides extend beyond the typical card crop for wide phone screens. -->
+  <path fill="#fff2d4" d="M-400 0h1600v500H-400z"/>
+  <circle cx="574" cy="181" r="218" fill="#ffae7a"/>
+  <path fill="#79b2a7" d="M-174 422v-74a126 126 0 0 1 160-122 117 117 0 0 1 129-109C183-76 455-57 495 161c134-22 187 45 207 103 101-56 224 30 209 158Z"/>
+  <path fill="#f8ac7c" d="M-400 391h1600v109H-400z"/>
+  <path fill="url(#dots)" opacity=".16" d="M-400 391H75l66 109h-541zM763 426l437-34v108H790z"/>
+
+  <!-- Display and search field -->
+  <path fill="#46767a" d="M372 349h87l9 62 33 11H329l34-11z"/>
+  <path fill="#80afa6" d="M368 378h95l5 33 33 11H329l34-11z"/>
+  <rect x="330" y="417" width="171" height="9" rx="4" fill="#fbf5d7"/>
+  <rect x="181" y="61" width="474" height="300" rx="20" fill="#193444"/>
+  <circle cx="418" cy="69" r="2.5" fill="#76b5ab"/>
+  <rect x="196" y="77" width="444" height="267" rx="9" fill="#fffbe5"/>
+  <path fill="#38757a" d="M196 86q0-9 9-9h426q9 0 9 9v44H196z"/>
+  <g fill="#ffca72">
+    <rect x="216" y="93" width="9" height="9" rx="2"/><rect x="228" y="93" width="9" height="9" rx="2"/>
+    <rect x="216" y="105" width="9" height="9" rx="2"/><rect x="228" y="105" width="9" height="9" rx="2"/>
+  </g>
+  <rect x="258" y="87" width="351" height="33" rx="16.5" fill="#fffcdf"/>
+  <g fill="none" stroke="#20414a" stroke-width="4" stroke-linecap="round">
+    <circle cx="280" cy="102" r="7.5"/><path d="m286 108 6 6"/>
+  </g>
+  <path stroke="#83b4a9" stroke-width="7" stroke-linecap="round" d="M309 104h62m14 0h30m14 0h85"/>
+  <circle cx="591" cy="103.5" r="13" fill="#ed7841"/>
+  <path d="M584 104h13m-5-5 5 5-5 5" fill="none" stroke="#fff9d9" stroke-width="2.5"/>
+
+  <!-- A frame from the wildlife archive -->
+  <g clip-path="url(#video)">
+    <path fill="url(#sky)" d="M233 145h271v168H233z"/>
+    <circle cx="412" cy="214" r="48" fill="#fff3b2"/>
+    <path fill="#dc6942" d="M233 244q47-45 91-15t84 7l47-25q26-13 49-2v91H233z"/>
+    <path fill="#964948" d="M233 257q72-46 161-10t111-19v60H233z"/>
+    <path fill="#ef9952" d="M233 263h271v50H233z"/>
+    <path stroke="#ffdd82" stroke-width="4" stroke-linecap="round" d="M380 268h59m-51 8h54m-61 8h39m-15 9h33"/>
+    <path fill="#21424a" d="M224 252q60-8 123 3l70 6-109 8 42 6-119 10zM502 243l-54 17 35 4-27 8 57 5z"/>
+    <!-- Acacia -->
+    <path fill="#315052" d="m467 254 4-37-14-19 16 11 8-10-6 18 3 37zM432 195q-6-8 11-12 1-6 15-5 7-11 27-4 20-3 27 14l-1 12-33-2-25 5-22-3z"/>
+    <path d="M320 172q9-2 13 6 2-8 11-9m6 16q6-1 9 4 1-5 7-6" fill="none" stroke="#894345" stroke-width="3" stroke-linecap="round"/>
+    <!-- Elephant -->
+    <path fill="#2c5260" d="M302 218q-1-18 23-21l37 2 4 16-11 12-1 31h-14l-5-27h-8l-11 27h-14l9-27z"/>
+    <path fill="#183445" d="M286 235q7-13 5-21 0-24 28-24 19-1 37 5 8-9 24-5 13 2 16 17 5 12 4 31 0 13 10 14 6 1 6-5 5-2 6 3-1 13-14 12-18-1-19-23l-3-15-17 3 4 30h-17l-9-24q-13 5-34-2l-9 26h-16l6-30 1-16-5 21z"/>
+    <path fill="#365665" d="M377 197q-17-16-30 0-9 10 6 26 17 13 24-6z"/>
+    <path fill="#fff1c2" d="M380 218q17 4 27-6-4 13-24 12z"/>
+    <circle cx="386" cy="208" r="1.9" fill="#ffd16e"/>
+    <path fill="#193647" d="M230 291h278v28H230z"/>
+    <path d="M247 296v11l10-5.5z" fill="#fffae0"/>
+    <path d="M270 302h218" stroke="#6e9690" stroke-width="4"/>
+    <path d="M270 302h133" stroke="#ff8a55" stroke-width="4"/>
+    <circle cx="403" cy="302" r="6" fill="#fff4c8"/>
+  </g>
+
+  <!-- Filmstrip -->
+  <rect x="518" y="145" width="101" height="78" rx="9" fill="#9ad2c0"/>
+  <circle cx="588" cy="166" r="12" fill="#fff5c6"/>
+  <path fill="#437b7d" d="m518 205 36-44 25 31 15-14 25 26v10q0 9-9 9h-83q-9 0-9-9z"/>
+  <path fill="#fffbe6" d="m539 180 15-19 15 19-10-4-5 5-5-5z"/>
+  <path fill="#195065" d="m518 211 20-11 38 10 43-13v17q0 9-9 9h-83q-9 0-9-9z"/>
+  <rect x="518" y="235" width="101" height="78" rx="9" fill="#62b7b0"/>
+  <path fill="#358690" d="M518 265q23 10 54 1t47 2v36q0 9-9 9h-83q-9 0-9-9z"/>
+  <path fill="#193f54" d="M591 275q-5 5-17 2c-28-8-45 1-42 11s43 17 63-7q13 1 16 7 1-8-9-13 5-6 3-13-10 3-14 13z"/>
+  <path fill="#c5e2cf" d="M532 288q22 8 46 2-35 14-46-2z"/>
+  <path fill="#173749" d="m557 286 18 15-5-13z"/>
+  <g stroke="#e3efcd" stroke-width="3" fill="none" stroke-linecap="round"><path d="M555 266q0-11-10-11m11 8q1-11 8-11"/></g>
+
+  <!-- Books, potted leaves and desk -->
+  <path fill="url(#leaf)" d="M658 372q-59-25-58-76 46 11 58 76-42-96-7-133 33 52 7 133 8-87 61-105 0 70-61 105 27-50 75-46-22 45-75 46z"/>
+  <path fill="none" stroke="#154354" stroke-width="3" d="m653 371-38-52m44 54-8-104m12 100 39-73m-34 73 41-32"/>
+  <path fill="#f5a936" d="M622 361h75l-12 63h-52z"/>
+  <path fill="#de6739" d="M622 361h75l-3 15h-70z"/>
+  <path fill="#e45c32" d="M490 406h102v19H490q-14-10 0-19"/>
+  <path fill="#fff6cb" d="M497 410h95v11h-95q-10-6 0-11"/>
+  <path fill="#29636a" d="M502 390h102v16H502z"/>
+  <path fill="#ffcb74" d="M502 394h94v8h-94z"/>
+  <path fill="#183749" d="M100 425h642v14H100zm552 14h15l10 61h-10z"/>
+  <path fill="#ffefd0" d="M252 418h159v7H252z"/>
+
+  <!-- Editor -->
+  <path fill="#c74523" d="m144 255 52 8-6 51-54-19z"/>
+  <path fill="#ee622a" d="M151 225q6-38 57-25l12 20-2 18 10 19-9 3q1 29-12 29l-30-12-18-24z"/>
+  <path fill="#183448" d="M141 268c4-21-21-36-14-61q3-15 17-16 5-18 32-15c21 3 44-8 52 11 7 20-10 30-28 27l-10 23-12 8-2 26z"/>
+  <circle cx="174" cy="243" r="11" fill="#ef6731"/>
+  <g stroke="#183448" stroke-width="4" fill="none"><path d="m183 236 30-4"/><rect x="207" y="229" width="17" height="16" rx="5"/></g>
+  <path fill="#25655f" d="M123 292q-52 15-48 107l18 101h154l-22-151q-5-46-69-60z"/>
+  <path fill="#f5a52d" d="m124 293 11-20 61 25-3 23z"/>
+  <path fill="#d14b26" d="m272 405 37 1 20-8 17 2 15 14-3 4h-72z"/>
+  <path fill="url(#shirt)" d="M162 316q32-23 54 10l39 68 46 8-5 23h-76q-13 0-23-14l-37-50q-18-27 2-45z"/>
+  <path fill="url(#dots)" opacity=".28" d="m155 354 64 55 78 12-1 4h-76q-13 0-23-14z"/>
+  <path fill="#6fa39c" d="M52 367q-6-17 9-17h74q18 0 23 20l33 130h-90z"/>
+  <path fill="#2f596b" d="M33 370q-4-20 16-20h70q18 0 23 20l33 130H66z"/>
+</svg>
