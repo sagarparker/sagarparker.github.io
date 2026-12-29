@@ -1,24 +1,25 @@
 {
   "files": {
-    "main.css": "/static/css/main.1d0ca24e.css",
-    "main.js": "/static/js/main.0e4abc63.js",
+    "main.css": "/static/css/main.464a1d8a.css",
+    "main.js": "/static/js/main.b33fb4c7.js",
     "static/js/453.a7d99afe.chunk.js": "/static/js/453.a7d99afe.chunk.js",
     "static/media/trusttag.png": "/static/media/trusttag.d3006e89b0ddcfddbe4a.png",
     "static/media/r_python.png": "/static/media/r_python.7592a736086e0b4d5333.png",
     "static/media/x402_chat.png": "/static/media/x402_chat.75f5ef12376be3455cb3.png",
     "static/media/java.jpg": "/static/media/java.3826ec8c6920c5011d5e.jpg",
     "static/media/collective.png": "/static/media/collective.7ae7edbae1798f457aa1.png",
-    "static/media/office_tour.jpg": "/static/media/office_tour.7ad02ae69a2f1b1d960b.jpg",
+    "static/media/office_tour_wide.jpg": "/static/media/office_tour_wide.dc6abfdb9ad20c59270f.jpg",
+    "static/media/press-start-2p.woff2": "/static/media/press-start-2p.24369de5cf72ad2cf795.woff2",
     "static/media/profile_pic.jpeg": "/static/media/profile_pic.933ef6d2806bcce727ea.jpeg",
     "static/media/gridbalance.svg": "/static/media/gridbalance.6f4d0dfbcab3fb04d36e1c62e0163349.svg",
     "static/media/mediamesh.svg": "/static/media/mediamesh.bb6df92ccf33b56cbf7e57ef04e234a9.svg",
     "index.html": "/index.html",
-    "main.1d0ca24e.css.map": "/static/css/main.1d0ca24e.css.map",
-    "main.0e4abc63.js.map": "/static/js/main.0e4abc63.js.map",
+    "main.464a1d8a.css.map": "/static/css/main.464a1d8a.css.map",
+    "main.b33fb4c7.js.map": "/static/js/main.b33fb4c7.js.map",
     "453.a7d99afe.chunk.js.map": "/static/js/453.a7d99afe.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.1d0ca24e.css",
-    "static/js/main.0e4abc63.js"
+    "static/css/main.464a1d8a.css",
+    "static/js/main.b33fb4c7.js"
   ]
 }
