@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dunder Mifflin Scranton | Meet the Crew</title>
+    <script type="module" crossorigin src="/office/assets/index-Caca62ex.js"></script>
+    <link rel="stylesheet" crossorigin href="/office/assets/index-CeLsroqB.css">
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <div id="hud" class="hidden">
+      <div class="hud-title">
+        <span class="logo">Dunder Mifflin</span>
+        <span class="sub">Scranton Branch</span>
+        <button id="mute-btn" class="mc-button small" type="button">♪ Music: On</button>
+      </div>
+      <div id="crosshair" class="hidden"></div>
+      <div id="look-hint" class="hidden">Click to look around</div>
+      <div class="hud-right">
+        <div class="hud-progress">Crew met: <strong id="met-count">0</strong>/<span id="met-total">0</span></div>
+        <canvas id="minimap"></canvas>
+      </div>
+      <div class="hud-controls">
+        <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> move · <kbd>Shift</kbd> run · mouse look · <kbd>E</kbd> talk · <kbd>M</kbd> mute · <kbd>Tab</kbd> map
+      </div>
+      <div id="hotbar"></div>
+    </div>
+
+    <div id="prompt" class="hidden"></div>
+    <div id="toast" class="hidden">
+      <div id="toast-title"></div>
+      <div id="toast-text"></div>
+    </div>
+
+    <div id="dialogue" class="hidden">
+      <div class="portrait-slot"><img id="dlg-portrait" alt="" /></div>
+      <div class="dlg-body">
+        <div class="dlg-header">
+          <span id="dlg-name"></span>
+          <span id="dlg-role"></span>
+        </div>
+        <p id="dlg-text"></p>
+        <div id="dlg-links"></div>
+        <div id="dlg-choices"></div>
+        <div id="dlg-hint">Space / click to continue ▸</div>
+      </div>
+    </div>
+
+    <div id="intro">
+      <div class="intro-card">
+        <div class="intro-logo">DUNDER<br />MIFFLIN</div>
+        <div class="splash">Now in blocks!</div>
+        <div class="intro-tag">Paper Company, Inc. · Scranton, PA</div>
+        <p id="intro-text"></p>
+        <ul class="intro-keys">
+          <li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrow keys to walk</li>
+          <li>Move the mouse to look around (click to capture it, <kbd>Esc</kbd> to release)</li>
+          <li>Look at someone and press <kbd>E</kbd> to talk · <kbd>M</kbd> mutes the music</li>
+        </ul>
+        <button id="start-btn" class="mc-button" disabled>Loading…</button>
+      </div>
+    </div>
+
+  </body>
+</html>
