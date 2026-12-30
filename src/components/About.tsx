@@ -26,7 +26,7 @@ const About: React.FC = () => (
         the University of Mumbai and am pursuing a Master's in Computer Software
         Engineering at San Jose State University. I write mostly Python, Rust,
         and TypeScript, and I like problems where verifiability, performance, and
-        developer ergonomics all have to hold at once.
+        developer ergonomics all matter.
       </p>
     </Fade>
   </section>
